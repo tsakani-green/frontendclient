@@ -1,0 +1,14 @@
+{
+  "name": "frontend-compat",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "npm --prefix ../adminClient run dev",
+    "build": "npm --prefix ../adminClient run build",
+    "preview": "npm --prefix ../adminClient run preview",
+    "test:e2e": "npm --prefix ../adminClient run test:e2e"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
